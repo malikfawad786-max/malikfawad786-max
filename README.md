@@ -46,7 +46,7 @@ const fawadMalik = {
 
 A verified digital marketplace for SaaS licenses, developer scripts, and agency tools, with secure payments and instant delivery.
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=malikfawad786-max&repo=EliteNova&theme=nord&hide_border=false&border_color=8B5CF6&title_color=8B5CF6&text_color=e4e4e7&icon_color=8B5CF6" alt="Nova Agency Hub repo card"/>
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=malikfawad786-max&repo=EliteNova&theme=nord&hide_border=false&border_color=8B5CF6&title_color=8B5CF6&text_color=e4e4e7&icon_color=8B5CF6&cache_seconds=86400" alt="Nova Agency Hub repo card"/>
 
 | Layer    | Technology              |
 |----------|--------------------------|
@@ -72,10 +72,10 @@ A verified digital marketplace for SaaS licenses, developer scripts, and agency 
 <table align="center">
 <tr>
 <td>
-<img src="https://github-readme-stats.vercel.app/api?username=malikfawad786-max&show_icons=true&include_all_commits=true&rank_icon=github&theme=nord&hide_border=false&border_color=8B5CF6&title_color=8B5CF6&icon_color=8B5CF6&text_color=e4e4e7" alt="GitHub Stats"/>
+<img src="https://github-readme-stats.vercel.app/api?username=malikfawad786-max&show_icons=true&include_all_commits=true&rank_icon=github&theme=nord&hide_border=false&border_color=8B5CF6&title_color=8B5CF6&icon_color=8B5CF6&text_color=e4e4e7&cache_seconds=86400" alt="GitHub Stats"/>
 </td>
 <td>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malikfawad786-max&layout=donut&theme=nord&hide_border=false&border_color=8B5CF6&title_color=8B5CF6&text_color=e4e4e7" alt="Top Languages"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malikfawad786-max&layout=donut&theme=nord&hide_border=false&border_color=8B5CF6&title_color=8B5CF6&text_color=e4e4e7&cache_seconds=86400" alt="Top Languages"/>
 </td>
 </tr>
 </table>
